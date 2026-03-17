@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background-color: #FAF8F5;
+    color: #3D2E1E;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: #D4C5B0;
+    color: #3D2E1E;
+  }
+
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: #FAF8F5; }
+  ::-webkit-scrollbar-thumb { background: #D4C5B0; }
+}
+
+@layer utilities {
+  .font-display  { font-family: 'Playfair Display', Georgia, serif; }
+  .font-accent   { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+  .transition-image {
+    transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .btn-gold {
+    @apply bg-gold text-bark uppercase tracking-widest text-xs px-8 py-3
+           hover:bg-gold-dark transition-colors duration-200 font-sans font-medium;
+  }
+
+  .btn-outline {
+    @apply border border-bark text-bark uppercase tracking-widest text-xs px-8 py-3
+           hover:bg-bark hover:text-parchment transition-colors duration-200 font-sans font-medium;
+  }
+
+  .label-caps {
+    @apply uppercase tracking-widest text-xs font-sans font-medium text-stone;
+  }
+}

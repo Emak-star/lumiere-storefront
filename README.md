@@ -2,7 +2,7 @@
 
 A fully responsive e-commerce storefront for a premium skincare brand, built as a portfolio project demonstrating production-quality React UI development.
 
-**Live demo:** [your-url-here]
+**Live demo:** https://lumiere-storefront-gamma.vercel.app
 
 ## Lighthouse scores
 
